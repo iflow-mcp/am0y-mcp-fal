@@ -1,0 +1,20 @@
+[project]
+name = "iflow-mcp_am0y-mcp-fal"
+version = "1.0.0"
+description = "Access fal.ai models and generate content through MCP"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=0.1.0",
+    "httpx>=0.27.0",
+    "aiofiles>=24.1.0",
+]
+
+[project.scripts]
+mcp-fal = "main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["api"]

@@ -15,8 +15,7 @@ from api.config import get_api_key, SERVER_NAME, SERVER_DESCRIPTION, SERVER_VERS
 
 mcp = FastMCP(
     SERVER_NAME,
-    description=SERVER_DESCRIPTION,
-    dependencies=SERVER_DEPENDENCIES,
+    instructions=SERVER_DESCRIPTION,
     version=SERVER_VERSION
 )
 
@@ -25,6 +24,8 @@ register_generation_tools(mcp)
 register_storage_tools(mcp)
 
 def main():
+    # API key is optional for basic MCP functionality
+    # Required tools will check for API key when needed
     try:
         get_api_key()
     except ValueError:

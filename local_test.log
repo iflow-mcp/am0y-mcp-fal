@@ -1,0 +1,97 @@
+2026-02-08 06:10:19 - INFO - 🚀 启动FastMCP服务器: /app/auto-mcp-upload/.venv/bin/python main.py (工作目录: /app/auto-mcp-upload/data/5380)
+2026-02-08 06:10:20 - INFO - ✅ FastMCP服务器启动成功
+2026-02-08 06:10:20 - INFO - 📤 发送FastMCP请求: initialize
+2026-02-08 06:10:27 - INFO - 📥 收到FastMCP响应: 1
+2026-02-08 06:10:27 - INFO - ✅ FastMCP初始化成功
+2026-02-08 06:10:27 - INFO - 📤 发送FastMCP请求: tools/list
+2026-02-08 06:10:27 - INFO - 📥 收到FastMCP响应: 2
+2026-02-08 06:10:27 - INFO - 🛠️  成功获取到 8 个FastMCP工具:
+2026-02-08 06:10:27 - INFO -    1. models
+2026-02-08 06:10:27 - INFO -       描述: List available models on fal.ai. Ensure to use the total and page arguments. Avoid listing all the models at once.
+
+Args:
+    page: The page number of models to retrieve (pagination)
+    total: The total number of models to retrieve per page
+    
+Returns:
+    A list of models with their metadata
+2026-02-08 06:10:27 - INFO -       参数: ['page', 'total']
+2026-02-08 06:10:27 - INFO - 
+2026-02-08 06:10:27 - INFO -    2. search
+2026-02-08 06:10:27 - INFO -       描述: Search for models on fal.ai based on keywords.
+
+Args:
+    keywords: The search terms to find models
+    
+Returns:
+    A list of models matching the search criteria
+2026-02-08 06:10:27 - INFO -       参数: ['keywords']
+2026-02-08 06:10:27 - INFO - 
+2026-02-08 06:10:27 - INFO -    3. schema
+2026-02-08 06:10:27 - INFO -       描述: Get the OpenAPI schema for a specific model.
+
+Args:
+    model_id: The ID of the model (e.g., "fal-ai/flux/dev")
+    
+Returns:
+    The OpenAPI schema for the model
+2026-02-08 06:10:27 - INFO -       参数: ['model_id']
+2026-02-08 06:10:27 - INFO - 
+2026-02-08 06:10:27 - INFO -    4. generate
+2026-02-08 06:10:27 - INFO -       描述: Generate content using a fal.ai model.
+
+Args:
+    model: The model ID to use (e.g., "fal-ai/flux/dev")
+    parameters: Model-specific parameters as a dictionary
+    queue: Whether to use the queuing system (default: False)
+    
+Returns:
+    The model's response
+2026-02-08 06:10:27 - INFO -       参数: ['model', 'parameters', 'queue']
+2026-02-08 06:10:27 - INFO - 
+2026-02-08 06:10:27 - INFO -    5. result
+2026-02-08 06:10:27 - INFO -       描述: Get the result of a queued request.
+
+Args:
+    url: The response_url from a queued request
+    
+Returns:
+    The generation result
+2026-02-08 06:10:27 - INFO -       参数: ['url']
+2026-02-08 06:10:27 - INFO - 
+2026-02-08 06:10:27 - INFO -    6. status
+2026-02-08 06:10:27 - INFO -       描述: Check the status of a queued request.
+
+Args:
+    url: The status_url from a queued request
+    
+Returns:
+    The current status of the queued request
+2026-02-08 06:10:27 - INFO -       参数: ['url']
+2026-02-08 06:10:27 - INFO - 
+2026-02-08 06:10:27 - INFO -    7. cancel
+2026-02-08 06:10:27 - INFO -       描述: Cancel a queued request.
+
+Args:
+    url: The cancel_url from a queued request
+    
+Returns:
+    The result of the cancellation attempt
+2026-02-08 06:10:27 - INFO -       参数: ['url']
+2026-02-08 06:10:27 - INFO - 
+2026-02-08 06:10:27 - INFO -    8. upload
+2026-02-08 06:10:27 - INFO -       描述: Upload a file to fal.ai storage.
+
+Args:
+    path: The absolute path to the file to upload
+    
+Returns:
+    Information about the uploaded file, including the file_url
+2026-02-08 06:10:27 - INFO -       参数: ['path']
+2026-02-08 06:10:27 - INFO - 
+2026-02-08 06:10:27 - INFO - 🎉 所有FastMCP测试通过！
+2026-02-08 06:10:27 - INFO - 🧹 FastMCP服务器进程已清理
+
+🔄 开始FastMCP测试...
+
+✅ FastMCP测试成功！服务器可以正常工作
